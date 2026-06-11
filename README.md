@@ -1,7 +1,5 @@
-# FinTech AWS Security Platform - Capstone Project
+# FinTech AWS Security Platform 
 
-> **Lead DevOps Engineer** | Nairobi-based Fintech | Central Bank of Kenya regulated  
-> Multi-account, Zero-Trust, Fully Automated Security Platform on AWS
 
 ---
 
